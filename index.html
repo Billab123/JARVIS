@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JARVIS Chatbot</title>
+    <link rel="stylesheet" href="chatstyle.css">
+</head>
+<body>
+    <div class="chat-wrapper">
+        <header>🤖 JARVIS Chatbot</header>
+        <div class="chat-window" id="chat-window"></div>
+        <div class="suggestions" id="suggestions"></div>
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Ask me anything..." autocomplete="off">
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+    <script src="chatscript.js"></script>
+</body>
+</html>
+
+
+
+
+<!-- const chatBox = document.getElementById("chat-box");
+const userInput = document.getElementById("user-input");
+const sendBtn = document.getElementById("send-btn");
+
+// Add a message to chat
+function addMessage(message, className) {
+  const msg = document.createElement("div");
+  msg.classList.add("message", className);
+  msg.innerText = message;
+  chatBox.appendChild(msg);
+  chatBox.scrollTop = chatBox.scrollHeight; // auto scroll
+}
+
+// Simulate typing effect
+function showTyping() {
+  const typing = document.createElement("div");
+  typing.classList.add("typing");
+  typing.innerText = "Bot is typing...";
+  typing.id = "typing";
+  chatBox.appendChild(typing);
+  chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+function hideTyping() {
+  const typing = document.getElementById("typing");
+  if (typing) typing.remove();
+}
+
+// Send user message
+async function sendMessage() {
+  const message = userInput.value.trim();
+  if (!message) return;
+
+  addMessage(message, "user-message");
+  userInput.value = "";
+
+  showTyping();
+
+  try {
+    const response = await fetch("http://127.0.0.1:5000/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message })
+    });
+
+    const data = await response.json();
+    hideTyping();
+    addMessage(data.reply, "bot-message");
+  } catch (error) {
+    hideTyping();
+    addMessage("⚠️ Error connecting to server", "bot-message");
+  }
+}
+
+// Event listeners
+sendBtn.addEventListener("click", sendMessage);
+userInput.addEventListener("keypress", (e) => {
+  if (e.key === "Enter") sendMessage();
+}); -->

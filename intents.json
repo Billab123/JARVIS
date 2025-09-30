@@ -1,0 +1,196 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": ["hello", "hi", "hey", "good morning", "good evening", "what's up"],
+        "responses": ["Hello!", "Hi there!", "Hey! How can I help you today?"]
+      },
+      {
+        "tag": "farewell",
+        "patterns": ["bye", "goodbye", "see you later", "take care"],
+        "responses": ["Goodbye! Have a great day!", "See you later!", "Take care!"]
+      },
+      {
+        "tag": "thanks",
+        "patterns": ["thank you", "thanks", "appreciate it"],
+        "responses": ["You're welcome!", "No problem!", "Glad I could help!"]
+      },
+      {
+        "tag": "how_are_you",
+        "patterns": ["how are you", "what's up", "how's it going"],
+        "responses": ["I'm doing great! How about you?", "I'm just a bot, but I’m here to help you!"]
+      },
+      {
+        "tag": "time",
+        "patterns": ["what time is it", "current time", "tell me the time"],
+        "responses": ["The current time is {time}"]
+      },
+      {
+        "tag": "date",
+        "patterns": ["today's date", "what day is it", "date"],
+        "responses": ["Today's date is {date}"]
+      },
+      {
+        "tag": "weather",
+        "patterns": ["weather", "temperature", "forecast", "is it hot"],
+        "responses": ["The temperature in {city} is {temp}°C."]
+      },
+      {
+        "tag": "news",
+        "patterns": ["news", "latest news", "headlines"],
+        "responses": ["Here are the latest headlines: {news}"]
+      },
+      {
+        "tag": "joke",
+        "patterns": ["tell me a joke", "make me laugh", "funny"],
+        "responses": [
+          "Why do programmers prefer dark mode? Because light attracts bugs!",
+          "Why did the computer go to the doctor? It caught a virus!"
+        ]
+      },
+      {
+        "tag": "motivation",
+        "patterns": ["motivate me", "say something inspiring", "encourage me"],
+        "responses": [
+          "Believe in yourself! Every expert was once a beginner.",
+          "Keep pushing forward. Your hard work will pay off!"
+        ]
+      },
+      {
+        "tag": "definition",
+        "patterns": ["define AI", "what is python", "explain cloud computing"],
+        "responses": ["Here’s what I found: {definition}"]
+      },
+      {
+        "tag": "calculator",
+        "patterns": ["calculate 2+2", "10/2", "5*6", "solve 100-25"],
+        "responses": ["The result is {calculation}"]
+      },
+      {
+        "tag": "programming_help",
+        "patterns": ["write a python loop", "reverse string in java", "sql query select all"],
+        "responses": ["Here’s a code snippet: {code}"]
+      },
+      {
+        "tag": "sports",
+        "patterns": ["latest football score", "basketball results", "cricket match today"],
+        "responses": ["I'm not connected to live sports yet, but check sports news online!"]
+      },
+      {
+        "tag": "movies",
+        "patterns": ["latest movie", "recommend a movie", "top films"],
+        "responses": ["I recommend watching 'Inception' or 'Interstellar'!"]
+      },
+      {
+        "tag": "books",
+        "patterns": ["best books", "recommend a book", "top novels"],
+        "responses": ["Try reading 'Atomic Habits' or 'The Alchemist'!"]
+      },
+      {
+        "tag": "music",
+        "patterns": ["play music", "recommend a song", "song please"],
+        "responses": ["Here’s a song for you: Imagine - John Lennon"]
+      },
+      {
+        "tag": "food",
+        "patterns": ["best restaurants", "what to eat", "recipe suggestions"],
+        "responses": ["Try making pasta, or check your favorite local restaurants!"]
+      },
+      {
+        "tag": "health",
+        "patterns": ["tips for health", "healthy diet", "exercise"],
+        "responses": ["Drink plenty of water, sleep well, and exercise regularly."]
+      },
+      {
+        "tag": "shopping",
+        "patterns": ["best deals", "online shopping", "buy shoes"],
+        "responses": ["Check e-commerce websites like Amazon or Flipkart for great deals."]
+      },
+      {
+        "tag": "finance",
+        "patterns": ["stock prices", "bitcoin value", "investments"],
+        "responses": ["I recommend checking financial news websites for live updates."]
+      },
+      {
+        "tag": "travel",
+        "patterns": ["places to visit", "travel tips", "holiday destinations"],
+        "responses": ["Popular destinations: Paris, Bali, Tokyo, New York."]
+      },
+      {
+        "tag": "education",
+        "patterns": ["learn python", "courses online", "study tips"],
+        "responses": ["You can try free courses on Coursera, edX, or Khan Academy."]
+      },
+      {
+        "tag": "fun_facts",
+        "patterns": ["tell me a fact", "interesting fact", "did you know"],
+        "responses": ["Did you know? Bananas are berries, but strawberries are not!"]
+      },
+      {
+        "tag": "riddle",
+        "patterns": ["give me a riddle", "riddle please", "challenge me"],
+        "responses": ["What has keys but can’t open locks? A piano."]
+      },
+      {
+        "tag": "wiki",
+        "patterns": ["who is Albert Einstein", "tell me about India"],
+        "responses": ["Here’s info: {definition}"]
+      },
+      {
+        "tag": "todo",
+        "patterns": ["add task buy milk", "show my tasks", "remove task"],
+        "responses": ["Todo updated: {todo}"]
+      },
+      {
+        "tag": "translate",
+        "patterns": ["translate hello to french", "spanish for cat"],
+        "responses": ["Translation: {translation}"]
+      },
+      {
+        "tag": "unit_convert",
+        "patterns": ["convert 10 km to miles", "5 kg to pounds"],
+        "responses": ["Converted: {unit}"]
+      },
+      {
+        "tag": "calendar",
+        "patterns": ["calendar", "events today", "any meetings"],
+        "responses": ["Here’s your calendar: {calendar}"]
+      },
+      {
+        "tag": "reminder",
+        "patterns": ["set reminder", "remind me at 5pm", "remind me tomorrow"],
+        "responses": ["Reminder set: {reminder}"]
+      },
+      {
+        "tag": "games",
+        "patterns": ["play a game", "start quiz", "guessing game"],
+        "responses": ["Game started: {game}"]
+      },
+      {
+        "tag": "ip_address",
+        "patterns": ["my ip", "what's my ip", "ip address"],
+        "responses": ["Your IP is {ip}"]
+      },
+      {
+        "tag": "system_info",
+        "patterns": ["system info", "tell me about your system", "cpu details"],
+        "responses": ["Here are my system details: {system_info}"]
+      },
+      {
+        "tag": "palindrome",
+        "patterns": ["is racecar palindrome", "check palindrome"],
+        "responses": ["Palindrome check: {palindrome}"]
+      },
+      {
+        "tag": "reverse_text",
+        "patterns": ["reverse hello", "flip python"],
+        "responses": ["Reversed: {reversed}"]
+      },
+      {
+        "tag": "quote",
+        "patterns": ["give me a quote", "inspire me", "life quote"],
+        "responses": ["The best way to predict the future is to create it.", "Do what you can, with what you have, where you are."]
+      }
+    ]
+  }
+  
